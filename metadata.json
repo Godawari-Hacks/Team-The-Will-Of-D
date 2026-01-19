@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Gramin Swasthya",
+  "description": "A rural health application with telemedicine, BMI calculator, and medical e-commerce features, supporting English and Nepali languages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
